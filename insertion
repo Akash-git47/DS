@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int arr[100], n, i, pos, value, choice, found;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter elements:\n");
+    for(i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+    do {
+        printf("\n--- MENU ---\n");
+        printf("1. Traversal\n2. Insertion\n3. Deletion\n4. Searching\n5. Exit\n");
+        printf("Enter your choice: ");
+        scanf("%d", &choice);
+        switch(choice) {
+            case 1: // Traversal
+                printf("Array elements are: ");
+                for(i = 0; i < n; i++) {
+                    printf("%d ", arr[i]);
+                }
+                break;
